@@ -1,5 +1,5 @@
-開発環境\n
+開発環境  
 
-[Netbeans](Netbeans)\n
-[jdk7](jdk7)\n
+[Netbeans](Netbeans)  
+[jdk7](jdk7)<br>
 
