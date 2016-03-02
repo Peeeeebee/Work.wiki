@@ -15,3 +15,10 @@ Hibernate
 <br>
 ・Hibernateのマッピング・ファイル
 ⇒Javaクラスが各テーブルの列を指定し、データの書き込み、取得を行うためのメソッドを利用する。
+<br>
+・POJO(プレーン・オールドJavaオブジェクト)
+
+1POJO+1Hibernateのマッピング・ファイル=1テーブルへのアクセス
+<br>
+・Hibernateリバース・エンジニアリング・ファイル
+IDE上でPOJOとHibernateマッピングファイルを作成するのに必要
