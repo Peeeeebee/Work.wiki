@@ -39,6 +39,6 @@ IDE上でPOJOとHibernateマッピングファイルを作成するのに必要
 test.class内でHibernateUtilクラスのgetSessionFactoryメソッドを呼び出し(DBセッションが作成された)  
 ↓  
 test.class内にテーブルからデータを取得するgetterメソッドを作成する。(ここでクエリ分をセッションに投げて、結果をreturn)  
-↓
+↓  
 test.class内に必要な分だけ、getterを追加していく  
 
