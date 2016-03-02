@@ -25,6 +25,11 @@ IDE上でPOJOとHibernateマッピングファイルを作成するのに必要
 <br>
 以下、一連の流れ
 <br>
-自分でDB接続用のクラスを作成(test.class)
+自分でDB接続用のクラスを作成(test.class)  
 ↓  
-test.class内でHibernateUtilクラスのgetSessionFactoryメソッドを呼び出し
+test.class内でHibernateUtilクラスのgetSessionFactoryメソッドを呼び出し(DBセッションが作成された)  
+↓  
+test.class内にテーブルからデータを取得するgetterメソッドを作成する。(ここでクエリ分をセッションに投げて、結果をreturn)  
+↓
+test.class内に必要な分だけ、getterを追加していく  
+
