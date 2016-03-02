@@ -17,7 +17,7 @@ Hibernate
 ※SessionFactory…DBセッションの管理
 <br>
 <br>
-・Hibernateのマッピング・ファイル
+・Hibernateのマッピング・ファイル(IDE上で作成すると、テーブル名.javaで作成されるもの)
 ⇒Javaクラスが各テーブルの列を指定し、データの書き込み、取得を行うためのメソッドを利用する。
 <br>
 <br>
