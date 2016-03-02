@@ -1,3 +1,4 @@
+[Hibernate_FW](Hibernate_FW)  
 Hibernate  
 要するにHibernateを使えば、DBアクセス単位じゃなく各テーブル単位でマッピングオブジェクトを作成できて、
 手軽な操作(SQL文をソースに記述する必要のなく、insert等もメソッドで指定できる?)ができるのではないか。
