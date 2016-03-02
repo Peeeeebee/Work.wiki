@@ -22,3 +22,9 @@ Hibernate
 <br>
 ・Hibernateリバース・エンジニアリング・ファイル
 IDE上でPOJOとHibernateマッピングファイルを作成するのに必要
+<br>
+以下、一連の流れ
+<br>
+自分でDB接続用のクラスを作成(test.class)
+↓  
+test.class内でHibernateUtilクラスのgetSessionFactoryメソッドを呼び出し
