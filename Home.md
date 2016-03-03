@@ -1,5 +1,9 @@
 開発環境  
-
+<br>
+開発モデル：MVC2  
+MVC2 = JavaでWebアプリケーション開発を行う上で推奨されている開発モデル
+[MVC2](MVC2)
+<br>
 [Netbeans](Netbeans)  
 [jdk7](jdk7)  
 [Hibernate](Hibernate)  
