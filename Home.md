@@ -2,9 +2,9 @@
 <br>
 開発モデル：MVC2  
 MVC2 = JavaでWebアプリケーション開発を行う上で推奨されている開発モデル  
+[MVC2](MVC2)  
 Facelets = JSFアプリケーションを構築するための新しいビュー技術。JSFのビューをHTMLふうのテンプレートを使って定義。  
 <br>
-[MVC2](MVC2)
 <br>
 [Netbeans](Netbeans)  
 [jdk7](jdk7)  
