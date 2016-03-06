@@ -15,7 +15,8 @@ Facelets = JSFアプリケーションを構築するための新しいビュー
 [MySQL](MySQL)  
 <br>
 [フレームワークとの結びつき](FW)  
-
+<br>
+[クラス図的な](class)
 <br>
 参考ページ
 https://netbeans.org/kb/docs/web/hibernate-webapp_ja.html
