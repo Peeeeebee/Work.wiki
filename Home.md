@@ -18,5 +18,6 @@ Facelets = JSFアプリケーションを構築するための新しいビュー
 <br>
 [クラス図的な](class)
 <br>
+<br>
 参考ページ
 https://netbeans.org/kb/docs/web/hibernate-webapp_ja.html
