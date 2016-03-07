@@ -19,7 +19,7 @@
 <br>
 クライアント(テンプレートを利用する画面)で使うタグ  
 <ui:composition>  
-→template属性必須　使用するテンプレートを指定
+→template属性必須　使用するテンプレートを指定  
 <ui:define>  
 →表示データの場所を指定(insertと対応)
 <ui:include>
