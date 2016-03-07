@@ -13,14 +13,14 @@
 <br>
 テンプレートで使うタグ  
 <ui:insert>  
-→表示データの読み込み場所に名前を付ける サンプル <ui:insert name ="top">  
+→表示データの読み込み場所に名前を付ける 
 <ui:include>  
-→表示データ取り込み元ファイルの指定 サンプル <ui:include src ="/header.xhtml" />  
+→表示データ取り込み元ファイルの指定  
 <br>
 クライアント(テンプレートを利用する画面)で使うタグ  
 <ui:composition>  
-→template属性必須　使用するテンプレートを指定 サンプル <ui:composition template="/templates/template.xhtml">  
+→template属性必須　使用するテンプレートを指定
 <ui:define>  
-→表示データの場所を指定(insertと対応) サンプル <ui:define name ="content">  
+→表示データの場所を指定(insertと対応)
 <ui:include>
-→表示データ取り込み元ファイルの指定 サンプル <ui:include src="content.xhtml" />
+→表示データ取り込み元ファイルの指定
