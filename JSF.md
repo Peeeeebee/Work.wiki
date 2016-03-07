@@ -21,6 +21,6 @@
 <ui:composition>  
 →template属性必須　使用するテンプレートを指定  
 <ui:define>  
-→表示データの場所を指定(insertと対応)  
+→compositionタグで読み込んだhtmlファイルのどの部分を使用するか指定する  
 <ui:include>  
 →表示データ取り込み元ファイルの指定
