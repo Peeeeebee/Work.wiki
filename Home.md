@@ -20,4 +20,9 @@ Facelets = JSFアプリケーションを構築するための新しいビュー
 <br>
 <br>
 参考ページ
-https://netbeans.org/kb/docs/web/hibernate-webapp_ja.html
+https://netbeans.org/kb/docs/web/hibernate-webapp_ja.html  
+<br>
+相当つまづいたのでメモメモ  
+JSFを使用する時の注意  
+1.ライブラリにjsfのjarが含まれること  
+2.web.xmlのスタートページ指定タグにて、faces/index.xhtml　みたいな記述にすること
