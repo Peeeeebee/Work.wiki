@@ -23,6 +23,7 @@ Facelets = JSFアプリケーションを構築するための新しいビュー
 https://netbeans.org/kb/docs/web/hibernate-webapp_ja.html  
 http://d.hatena.ne.jp/gloryof/20120818/1345298937  
 http://dream.mods.jp/first_jsf/part5.html  
+http://www.wakhok.ac.jp/~tomoharu/jsf2004/text/index_c7.html  
 <br>
 相当つまづいたのでメモメモ  
 JSFを使用する時の注意  
